@@ -1,8 +1,10 @@
 ---
 title: 'Release Notes'
 ---
-**2025-06-25:** Released Sitecore Experience Platform 10.4.1 rev. 012149
-**2026-11-02:** Released a version of Container Support Package with support for Traefik as the ingress controller for Sitecore container deployments on Azure Kubernetes Service.
+Publication history:<br/>
+**2025-06-25:** Released Sitecore Experience Platform 10.4.1 rev. 012149. <br/>
+**2026-11-02:** Released a version of Container Support Package with support for Traefik as the ingress controller for Sitecore container deployments on Azure Kubernetes Service. <br/>
+**2026-11-18:** Released ltsc2025 container images and Sitecore container deployment package with ltsc2025 support.
 
 Return to the [Sitecore Experience Platform 10.4 Update-1](/downloads/Sitecore_Experience_Platform/104/Sitecore_Experience_Platform_104_Update1) release page.
 
