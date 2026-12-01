@@ -36,6 +36,12 @@ hasInPageNav: false
   link1href="/downloads/Sitecore_Stream_for_Platform_DXP"
 />
 <Download
+  title="Sitecore MCP for Platform DXP"
+  description="MCP server for Sitecore XM/XP."
+  link1text="More info"
+  link1href="/downloads/Sitecore_MCP_for_Platform_DXP"
+/>
+<Download
   title="Sitecore Identity Server 8.0.37"
   description="Single sign-on mechanism for SXP deployments, used with Sitecore's membership storage or extended for use with an external identity provider."
   link1text="Get latest"
