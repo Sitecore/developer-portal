@@ -23,8 +23,8 @@ Use HTTPS, treat the API key as a secret, and test on a non-production instance 
 ## Capabilities
 
 - **Items:** Get, search, create, update, and delete items. Get templates and insert options.
-- **Versions:** List and delete item versions.
-- **Sites:** List site names, get site details, structure, and insert options.
+- **Versions:** Get, update, and remove item versions.
+- **Sites:** List site names, get site details, site structure, and site insert options.
 - **Links:** Generate Page Preview, Media, and Content Editor links.
 - **Translation:** Plan, retrieve sources for, commit, and verify translations at item, page, or tree scope.
 
@@ -32,7 +32,7 @@ The tool does not publish content. Changes are visible on the website after the 
 
 ## Security and Permissions
 
-- Every request runs as the Impersonation User of the API key the AI client sends in the `sc_apikey` header.
+- Updates to items are implicitly versioned.
 - Deleted items and versions move to the Recycle Bin.
 - Write operations respect Sitecore protection and locks held by other users.
 - The MCP server does not store prompts, AI responses, or conversation history.
