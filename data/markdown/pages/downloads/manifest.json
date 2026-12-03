@@ -32,6 +32,10 @@
           "path": "Sitecore_Stream_for_Platform_DXP"
         },
         {
+          "title": "Sitecore MCP for Platform DXP",
+          "path": "Sitecore_MCP_for_Platform_DXP"
+        },
+        {
           "title": "Sitecore Identity Server",
           "path": "Sitecore_Identity"
         },
