@@ -6,7 +6,7 @@ origin: https://dev.sitecore.net/Downloads/Resource_files_for_Modules/1x/Resourc
 
 Module resource files for upgrading Core, Master and Web databases. Use the packages for the modules and versions from which you are upgrading. Use the version of the [UpdateApp tool](/downloads/Sitecore_UpdateApp_Tool) specifically provided for and compatible with the version from which you are upgrading.
 
-Resource files for Modules 1.0.0 is used for upgrading to Sitecore XP 10.2, 10.3, and 10.4.
+Resource files for Modules 1.0.0 is used for upgrading to Sitecore XP 10.2, 10.3, 10.4 and 10.5.
 
 ## Downloads
 
