@@ -4,6 +4,7 @@ description: 'Sitecore Connect™ for Content Hub synchronizes data between SXP 
 origin: https://dev.sitecore.net/Downloads/Sitecore_Connect_for_Content_Hub.aspx
 ---
 ### Sitecore Connect™ for Content Hub 5.x
+[Sitecore Connect™ for Content Hub 5.4.0](/downloads/Sitecore_Connect_for_Content_Hub/5x/Sitecore_Connect_for_Content_Hub_540)\
 [Sitecore Connect™ for Content Hub 5.2.0](/downloads/Sitecore_Connect_for_Content_Hub/5x/Sitecore_Connect_for_Content_Hub_520)\
 [Sitecore Connect™ for Content Hub 5.1.0](/downloads/Sitecore_Connect_for_Content_Hub/5x/Sitecore_Connect_for_Content_Hub_510)\
 [Sitecore Connect™ for Content Hub 5.0.0](/downloads/Sitecore_Connect_for_Content_Hub/5x/Sitecore_Connect_for_Content_Hub_500)
