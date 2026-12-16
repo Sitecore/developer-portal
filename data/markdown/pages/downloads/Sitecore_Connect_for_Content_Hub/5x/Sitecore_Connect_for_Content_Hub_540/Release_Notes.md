@@ -10,7 +10,7 @@ Return to the [Sitecore Connect for Content Hub 5.4](/downloads/Sitecore_Connect
 ## New features/improvements
 | Description | Ref. |
 | --- | --- | 
-| ​​Added support for Sitecore XP. 10.5. | |
+| ​​Added support for Sitecore XP. 10.5. |
 
 ## Breaking Change
 | Description | Ref. |
@@ -36,3 +36,8 @@ Return to the [Sitecore Connect for Content Hub 5.4](/downloads/Sitecore_Connect
 | (CMP) Parallel Entity Processing with Ordering & Deduplication. | PDXP-25423 |
 | (CMP) Rate Limit Protection & Client Resilience Layer. | PDXP-25422 |
 | (CMP) Parallel Relation Fetching for CMP Import Pipeline. | PDXP-25421 |
+| (DAM) Insert from Sitecore DAM dialog missing UI Reskin styling. | PDXP-28047 |
+| (DAM) ResolveMultisiteTokens to better handle separator + reserved word in a Site name. | CFW-9538 |
+| (DAM) Added Null Check to Query Parameter. | CFW-9556, CFW-9557 |
+| (DAM) Added SXA Query Support to DAM files and links. | CFW-9564 |
+| (DAM) Added additional Validation logic to AltField Validator. | CFW-9600 |
