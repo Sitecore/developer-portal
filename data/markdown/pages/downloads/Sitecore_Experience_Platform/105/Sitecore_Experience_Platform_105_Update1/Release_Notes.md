@@ -13,6 +13,8 @@ This release is the first update to Sitecore XP 10.5. It contains accessibility 
 
 | Context | Description | Ref. |
 | --- | --- | --- |
+| Containers | Updated AKS to use mssql2025:latest,to ensure if AKS is mssql pod restart and repulled, it will always get the latest patch.| PDXP-33900 |
+| Deployment | Updated Solr URL parsing so numeric start values are handled correctly. | PDXP-33176 |
 | Security | Security enhancements | PDXP-34788,PDXP-34441,PDXP-33743,PDXP-30834 |
 
 ## Breaking changes
