@@ -7,11 +7,13 @@ origin: https://dev.sitecore.net/Downloads/Sitecore_Azure_Blob_Storage/1x/Siteco
   <Alert variant='warning' mb={4}>
     <AlertIcon />
     Impacted Sitecore version that may need to use Az Migration Scripts :  
-    • Sitecore 9.3.X  
-    • Sitecore 10.0.X  
-    • Sitecore 10.1.X  
-    • Sitecore 10.2.X  
-    • Sitecore 10.3.X
+    • Sitecore 9.3.X\
+    • Sitecore 10.0.X\
+    • Sitecore 10.1.X\
+    • Sitecore 10.2.X\
+    • Sitecore 10.3.X\
+    • Sitecore 10.4.X\
+    • Sitecore 10.5.X
   </Alert>
   
   <Alert variant='warning' mb={4}>
@@ -23,4 +25,4 @@ origin: https://dev.sitecore.net/Downloads/Sitecore_Azure_Blob_Storage/1x/Siteco
 
 | Resource                                                                                                                             | Description                                             |
 | ------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------- |
-| [Package for Migration Script](https://sitecoredev.azureedge.net/~/media/D99FCB94CB5E43C2A5B67E0CE00BBD36.ashx?date=20240227T091911) | Sitecore Azure Blob Storage Az Migration Script Package |
+| [Package for Migration Script](https://scdp.blob.core.windows.net/downloads/Sitecore%20Azure%20Blob%20Storage/1x/Sitecore%20Azure%20Blob%20Storage%20Az%20Migration%20Script/Sitecore%20Azure%20Blob%20Storage%20Az%20Migration%20Script.zip) | Sitecore Azure Blob Storage Az Migration Script Package |

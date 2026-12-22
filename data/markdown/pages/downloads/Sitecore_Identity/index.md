@@ -7,6 +7,7 @@ origin: https://dev.sitecore.net/Downloads/Sitecore_Identity.aspx
 [Sitecore Identity Server 9.0.7](/downloads/Sitecore_Identity/9x/Sitecore_Identity_Server_9007)
 
 ### Sitecore Identity Server 8.x
+**DEPRECATED** due to Microsoft's end-of-support for .NET 8.\
 [Sitecore Identity Server 8.0.37](/downloads/Sitecore_Identity/8x/Sitecore_Identity_Server_8037)\
 [Sitecore Identity Server 8.0.28](/downloads/Sitecore_Identity/8x/Sitecore_Identity_Server_8028)\
 [Sitecore Identity Server 8.0.16](/downloads/Sitecore_Identity/8x/Sitecore_Identity_Server_8016)
