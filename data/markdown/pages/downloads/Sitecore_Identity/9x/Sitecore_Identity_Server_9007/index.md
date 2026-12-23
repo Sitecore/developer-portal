@@ -3,7 +3,7 @@ title: 'Sitecore Identity Server 9.0.7'
 description: 'Sitecore Identity Server is the platform single sign-on mechanism for Sitecore Experience Platform and Sitecore Experience Commerce.'
 ---
 
-Sitecore Identity Server 9.0.7 is compatible with Sitecore XP 10.3 through 10.5.
+Sitecore Identity Server 9.0.7 is compatible with Sitecore XP 10.1 through 10.5.
 
 See [all available Identity Server versions](/downloads/Sitecore_Identity)
 
