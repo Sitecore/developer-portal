@@ -47,7 +47,7 @@ See [all available versions here](/downloads/Sitecore_Experience_Platform).
 
 | Resource                                                                                                                                 | Description                                                                                                                                          |
 | ---------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [Sitecore Identity Server](/downloads/Sitecore_Identity/9x/Sitecore_Identity_Server_9007)                                                | Single sign-on mechanism for SXP deployments, used with Sitecore's membership storage or can be extended for use with an external identity provider. |
+| [Sitecore Identity Server](/downloads/Sitecore_Identity/9x/Sitecore_Identity_Server_9008)                                                | Single sign-on mechanism for SXP deployments, used with Sitecore's membership storage or can be extended for use with an external identity provider. |
 | [Sitecore Experience Accelerator](/downloads/Sitecore_Experience_Accelerator)                   | Tools to accelerate the production of SXP websites enabled by reuse of templates, layouts, and renderings.                                           |
 
 ### Modules Compatibility Notice
