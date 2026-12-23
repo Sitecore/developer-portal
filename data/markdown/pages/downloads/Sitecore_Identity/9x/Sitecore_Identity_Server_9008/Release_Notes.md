@@ -11,8 +11,3 @@ Return to the [Sitecore Identity Server 9.0.8](/downloads/Sitecore_Identity/9x/S
 | Description | Ref. |
 | --- | --- |
 | Improved accessibility across Identity Server pages by declaring the user's display language, with English as the fallback, and increasing the contrast of primary buttons and warning messages. | PDXP-34649 |
-
-## Breaking Changes
-
-| Description | Ref. |
-| --- | --- |
