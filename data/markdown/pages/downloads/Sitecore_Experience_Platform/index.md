@@ -6,6 +6,7 @@ origin: https://dev.sitecore.net/Downloads/Sitecore_Experience_Platform
 
 ### Sitecore Experience Platform 10.5
 
+[Sitecore Experience Platform 10.5 Update-1](/downloads/Sitecore_Experience_Platform/105/Sitecore_Experience_Platform_105_Update1)\
 [Sitecore Experience Platform 10.5](/downloads/Sitecore_Experience_Platform/105/Sitecore_Experience_Platform_105)
 
 ### Sitecore Experience Platform 10.4
