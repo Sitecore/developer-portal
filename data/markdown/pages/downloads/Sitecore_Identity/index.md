@@ -4,6 +4,7 @@ description: 'Sitecore Identity Server is the platform single sign-on mechanism 
 origin: https://dev.sitecore.net/Downloads/Sitecore_Identity.aspx
 ---
 ### Sitecore Identity Server 9.x
+[Sitecore Identity Server 9.0.8](/downloads/Sitecore_Identity/9x/Sitecore_Identity_Server_9008)\
 [Sitecore Identity Server 9.0.7](/downloads/Sitecore_Identity/9x/Sitecore_Identity_Server_9007)
 
 ### Sitecore Identity Server 8.x
