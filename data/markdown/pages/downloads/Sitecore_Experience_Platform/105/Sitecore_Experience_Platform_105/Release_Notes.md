@@ -62,6 +62,12 @@ This release includes new features and improvements made in Sitecore Experience 
 
 ## Deprecated/Removed
 
+#### CDN Module Deprecation
+
+The CDN module is being deprecated, and Sitecore will no longer maintain or update the ARM templates previously provided for Azure CDN provisioning.
+Customers who wish to use alternative CDN services, such as Azure Front Door, can continue to do so by provisioning and managing their own infrastructure using ARM templates or other deployment methods.
+**This change does not affect existing CDN configuration capabilities or functionality within Sitecore XM/XP.**
+
 #### Connectors End-of-Support with SXP 10.5
 
 Sitecore is discontinuing support for the following connectors beginning with the SXP 10.5 release:
